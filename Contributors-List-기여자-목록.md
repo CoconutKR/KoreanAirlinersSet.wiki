@@ -1,0 +1,8 @@
+# Contributors / 기여자
+## Coder / 코더
+* [GBLINER](https://github.com/GBLINER) - NML Codes
+
+## Designers / 디자이너
+* [GBLINER](https://github.com/GBLINER) - Major Graphics
+
+(Some of the sprites were extracted from the [World Airliners Set](https://www.tt-forums.net/viewtopic.php?t=39227) and GPL v3 was adopted under the license of WAS.)

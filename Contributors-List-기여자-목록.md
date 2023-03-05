@@ -1,8 +1,12 @@
 # Contributors / 기여자
-## Coder / 코더
-* [Coconut](https://github.com/CoconutKR) - NML Codes
+## Producer / 제작자
+* [Coconut](https://github.com/CoconutKR) - NewGRF Producer
 
-## Designers / 디자이너
+## Coder / 코드 기여자
+* [Coconut](https://github.com/CoconutKR) - Major NML Codes
+* [TELK](https://github.com/telk)
+
+## Designers / 그래픽 기여자
 * [Coconut](https://github.com/CoconutKR) - Major Graphics
 * [Gamunbi](https://github.com/Gamunbi) - Graphics
 

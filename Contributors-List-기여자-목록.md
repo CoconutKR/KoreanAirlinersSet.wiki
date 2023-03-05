@@ -4,7 +4,7 @@
 
 ## Coder / 코드 기여자
 * [Coconut](https://github.com/CoconutKR) - Major NML Codes
-* [TELK](https://github.com/telk)
+* [TELK](https://github.com/telk5093)
 
 ## Designers / 그래픽 기여자
 * [Coconut](https://github.com/CoconutKR) - Major Graphics

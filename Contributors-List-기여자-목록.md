@@ -8,6 +8,6 @@
 
 ## Designers / 그래픽 기여자
 * [Coconut](https://github.com/CoconutKR) - Major Graphics
-* [Gamunbi](https://github.com/Gamunbi) - Graphics
+* [Nebula](https://github.com/serpensnebula) - Graphics
 
 (Some of the sprites were extracted from the [World Airliners Set](https://www.tt-forums.net/viewtopic.php?t=39227) and GPL v3 was adopted under the license of WAS.)
